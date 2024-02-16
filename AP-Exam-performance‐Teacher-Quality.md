@@ -6,14 +6,13 @@ We define teacher performance, or lack thereof, as the visible training, develop
 Advanced Placement teachers have a major responsibility of providing high school students with a head start on their academic path through the AP curriculum. Teaching AP courses is a difficult task; leading high school students through an intensive college-level curriculum towards passing demanding AP exams requires a specialized skill set. This article will look at the qualities of greatest AP teacher’s performance by [Quantabble.com](https://quantabble.com/).
 
 ## Qualities of greatest AP teacher’s performance:
-
-	Encourages an open and trustworthy environment for learning by demonstrating 
-	Leadership in the classroom.
-	Encourages critical thinking.
-	Encourages imaginative work.
-	Teamwork is emphasized.
-	Continually strives to enhance teaching abilities.
-	Positive feedback is provided.
+* Encourages an open and trustworthy environment for learning by demonstrating 
+* Leadership in the classroom.
+* Encourages critical thinking.
+* Encourages imaginative work.
+* Teamwork is emphasized.
+* Continually strives to enhance teaching abilities.
+* Positive feedback is provided.
 
  
 ## ### Promoting Academic Excellence:
